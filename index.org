@@ -1,5 +1,6 @@
 #+TITLE: Letranger.github.io
 #+AUTHOR: 顏永進
+#+SUBTITLE: Teaching notes on AI, Python, C++ and Emacs — from Zero to Error
 #+AUTHO: Yung Chin, Yeng
 #+EMAIL: yen.yungchin@gmail.com
 #+OPTIONS: toc:0 ^:nil num:nil
@@ -48,7 +49,7 @@
 - [[https://letranger.github.io/Emacs/EmacsNotes.html][Emacs]]
 - [[https://letranger.github.io/Emacs/EmacsOrgMode.html][Emacs Org]]
 
-* SWIFT
+* SWIFT :noexport:
 - [[https://letranger.github.io/SWIFT/Swift-Intro.html][Swift Introduction]]
 - [[https://letranger.github.io/SWIFT/SwiftUI.html][SWiftUI]]
 - [[https://letranger.github.io/SWIFT/MVVM.html][MVVM]]
@@ -58,10 +59,16 @@
 - [[https://scholar.google.com/citations?user=K8yP4_IAAAAJ&hl=en][Google Scholar]]
 - [[https://www.youtube.com/user/xletranger/videos][YouTube Videos]]
 - [[https://letranger.github.io/working/][研習、工作坊]]
-- [[https://market.cloud.edu.tw/list/ai.jsp][和AI做朋友]]
-- [[https://tkdbook.jyic.net/PC14110][台科大圖書：資訊科技]]
+- [[https://market.cloud.edu.tw/resources/web/1841948][和AI做朋友-相知篇：揭秘生成式AI]]
+- [[https://market.cloud.edu.tw/resources/web/1841952][和AI做朋友-相知篇（教案）：揭秘生成式AI]]
+- [[https://tkdbook.jyic.net/PC14110][台科大圖書：資訊科技]]  
+- [[https://market.cloud.edu.tw/resources/web/1806219][【第二版】和AI做朋友－相知篇：從0開始學AI (高中教材)]]
+- [[https://market.cloud.edu.tw/resources/web/1806220][【第二版】和AI做朋友－相知篇：從0開始學AI (高中教案)]]
+
 
 * 參與計畫  :noexport:
+** 2026
+- 國高中生成式AI補充教學資源發展計畫（第二期）/ 協同主持人
 ** 2025
 - 教育部國高中生成式AI補充教學資源發展計畫 / 協同主持人
 ** 2024
@@ -102,6 +109,7 @@
 5.	iOS程式設計
 
 * 指導學生  :noexport:
+- 第66屆第五分區科展 電腦與資訊學科 特優
 - 2026國際科展 三等奬
 - 2025國際科展 工程學/為視障者開發之學習輔助平台：結合Image-to-3D  AI模型之可觸式三維擴增實境顯示器與個人化之檢索增強生成（RAG）自然文字系統 三等奬
 - 第22旺宏科學獎 資訊 佳作(郭育愷)
