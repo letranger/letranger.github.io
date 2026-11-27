@@ -68,8 +68,8 @@ H2 {
   /*background-image: url(../images/lightblue.gif); */
   background-image: url(../images/tuzki-dub.gif);
   color: #2b804c; /* 主文字顏色 */
-  background: #fff0d6 url(../css/camus.png) no-repeat left center; /* 背景色+圖片 */
-  background-size: 50px 34px;
+  background: #fff0d6 url(images/icon/heading-full.png) no-repeat left center; /* 背景色+圖片 */
+  background-size: 48px 48px;
   background-repeat: no-repeat;
   background-position: left;
   text-indent: 50px;
