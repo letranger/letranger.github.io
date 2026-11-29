@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://letranger.github.io/sitemap.xml

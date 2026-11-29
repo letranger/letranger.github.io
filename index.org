@@ -44,7 +44,7 @@
   <img src="images/icon/icon-512.png" alt="Letranger" />
   <div>
     <p class="kicker">COMPUTER SCIENCE &amp; AI EDUCATION</p>
-    <p class="role">國立臺南第一高級中學 資訊科技教師・資訊教育博士</p>
+    <p class="role">國立臺南一中 資訊科技教師</p>
     <p>把有技術深度的人工智慧與程式設計知識，轉化成高中生可以理解、實作與研究的課程。這裡是我的開放教材、教材著作與研習紀錄。</p>
     <p class="links">
       <a href="https://github.com/letranger">GitHub</a>
@@ -82,17 +82,6 @@
 </script>
 #+end_export
 
-* 代表性成果 Selected Works
-- 教育部高中人工智慧教材《和AI做朋友－相知篇》
-  - [[https://market.cloud.edu.tw/resources/web/1841948][揭秘生成式AI（教材）]]｜[[https://market.cloud.edu.tw/resources/web/1841952][教案]]
-  - [[https://market.cloud.edu.tw/resources/web/1806219][【第二版】從0開始學AI（高中教材）]]｜[[https://market.cloud.edu.tw/resources/web/1806220][高中教案]]
-- 高中教科書：[[https://tkdbook.jyic.net/PC14110][台科大圖書《資訊科技》]]
-- 教材研發計畫（協同主持人）
-  - 國高中生成式AI補充教學資源發展計畫（第一期、第二期）
-  - 高中深度學習數位教材發展計畫
-  - 人工智慧高中推廣教育之示範例發展計畫
-- [[file:publications.org][完整教材與著作列表]]
-
 * 開放教材 Open Courseware
 ** 人工智慧 Artificial Intelligence
 - [[https://letranger.github.io/AI/][AI Notes: from Zero to Error]]：機器學習、深度學習、生成式 AI，臺南一中 AI 選修教材
@@ -109,6 +98,23 @@
 ** Emacs & Org Mode
 - [[https://letranger.github.io/Emacs/EmacsNotes.html][Emacs]]｜[[https://letranger.github.io/Emacs/EmacsOrgMode.html][Emacs Org]]
 
+* 經歷與著作 Experience & Publications
+** 著作 Publications
+- 教育部高中人工智慧教材《和AI做朋友－相知篇》
+  - [[https://market.cloud.edu.tw/resources/web/1841948][揭秘生成式AI（教材）]]｜[[https://market.cloud.edu.tw/resources/web/1841952][教案]]
+  - [[https://market.cloud.edu.tw/resources/web/1806219][【第二版】從0開始學AI（高中教材）]]｜[[https://market.cloud.edu.tw/resources/web/1806220][高中教案]]
+- 高中教科書：[[https://tkdbook.jyic.net/PC14110][台科大圖書《資訊科技》]]
+** 參與計畫 Projects
+- 教材研發計畫（協同主持人）
+  - 國高中生成式AI補充教學資源發展計畫（第一期、第二期）
+  - 高中深度學習數位教材發展計畫
+  - 人工智慧高中推廣教育之示範例發展計畫
+** 發表論文 Papers
+- [[file:publications.org][完整教材與著作列表]]
+** 研習與演講 Workshops & Talks
+- [[https://letranger.github.io/working/][研習、工作坊紀錄]]
+- YouTube 教學影片：[[https://www.youtube.com/@xletranger][Letranger Yen]]｜[[https://www.youtube.com/channel/UCuhT9jaUXr9ZwthtP8MA2iw][顏永進]]
+
 * 研究與學生指導 Research & Mentoring
 - 2026 國際科展 三等獎
 - 2025 國際科展 工程學 三等獎：為視障者開發之學習輔助平台：結合 Image-to-3D AI 模型之可觸式三維擴增實境顯示器與個人化之檢索增強生成（RAG）自然文字系統
@@ -116,10 +122,6 @@
 - 全國科展 電腦與資訊學科：第 61 屆第三名、第 64 屆佳作
 - 第五分區科展 電腦與資訊學科：第 60、61、63、66 屆特優
 - 指導學生參加國際資訊奧林匹亞、機器人、程式設計、資訊能力等國際或全國競賽獲獎
-
-* 研習與演講 Workshops & Talks
-- [[https://letranger.github.io/working/][研習、工作坊紀錄]]
-- YouTube 教學影片：[[https://www.youtube.com/@xletranger][Letranger Yen]]｜[[https://www.youtube.com/channel/UCuhT9jaUXr9ZwthtP8MA2iw][顏永進]]
 
 * 關於我 About
 - 現職：國立臺南第一高級中學 資訊科技教師
