@@ -125,6 +125,7 @@
 - 學歷：臺灣師範大學資訊教育研究所 博士、碩士；台南師範大學語文教育 學士
 - 專長：資訊教育、電腦化測驗、程式設計
 - 學術檔案：[[https://orcid.org/0000-0001-8706-475X][ORCiD]]｜[[https://scholar.google.com/citations?user=K8yP4_IAAAAJ&hl=en][Google Scholar]]
+- [[file:about.org][完整學經歷、參與計畫與學生指導成果]]
 
 * GitHub notes :noexport:
 - [[https://medium.com/%E9%80%B2%E6%93%8A%E7%9A%84-git-git-git/%E5%BE%9E%E9%9B%B6%E9%96%8B%E5%A7%8B-%E7%94%A8github-pages-%E4%B8%8A%E5%82%B3%E9%9D%9C%E6%85%8B%E7%B6%B2%E7%AB%99-fa2ae83e6276][從零開始: 用github pages 上傳靜態網站]]
