@@ -39,6 +39,8 @@
 - [[https://letranger.github.io/PythonCourse/Pandas.html][Pandas]]
 - [[https://letranger.github.io/PythonCourse/Crawler.html][Crawler: 網路資料解析與爬蟲]]
 - [[https://letranger.github.io/PythonCourse/gui.html][GUI:Python的人機界面]]
+- [[https://letranger.github.io/PythonCourse/Week1.html][Vibe Coding 第 1 週：從踩坑到軟體開發]]
+- [[https://letranger.github.io/PythonCourse/Week2.html][Vibe Coding 第 2 週：照規格，用 Codex 重做一次]]
 
 * CPP
 - [[https://letranger.github.io/CPP/BasicC++.html][C++ for TNFSH]]
