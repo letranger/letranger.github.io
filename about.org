@@ -111,6 +111,7 @@
   - [[https://market.cloud.edu.tw/resources/web/1841948][揭秘生成式AI（教材）]]｜[[https://market.cloud.edu.tw/resources/web/1841952][教案]]
   - [[https://market.cloud.edu.tw/resources/web/1806219][【第二版】從0開始學AI（高中教材）]]｜[[https://market.cloud.edu.tw/resources/web/1806220][高中教案]]
 - 高中教科書：[[https://tkdbook.jyic.net/PC14110][台科大圖書《資訊科技》]]
+- [[file:publications.org][完整教材與著作列表]]
 - 學術著作：[[https://scholar.google.com/citations?user=K8yP4_IAAAAJ&hl=en][Google Scholar]]｜[[https://orcid.org/0000-0001-8706-475X][ORCiD]]
 
 * 參與計畫

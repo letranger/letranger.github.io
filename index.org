@@ -91,6 +91,7 @@
   - 國高中生成式AI補充教學資源發展計畫（第一期、第二期）
   - 高中深度學習數位教材發展計畫
   - 人工智慧高中推廣教育之示範例發展計畫
+- [[file:publications.org][完整教材與著作列表]]
 
 * 開放教材 Open Courseware
 ** 人工智慧 Artificial Intelligence

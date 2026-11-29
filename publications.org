@@ -1,0 +1,89 @@
+#+TITLE: 教材與著作 Publications
+#+SUBTITLE: 顏永進 Yung-Chin Yen｜Letranger
+#+AUTHOR: 顏永進
+#+LANGUAGE: zh-TW
+#+DESCRIPTION: 顏永進（Yung-Chin Yen, Letranger）的教材、教科書與學術著作列表：教育部高中人工智慧教材《和AI做朋友》、高中資訊科技教科書、期刊與研討會論文。
+#+KEYWORDS: 顏永進, Yung-Chin Yen, Letranger, 高中資訊教育, AI教育
+#+OPTIONS: toc:nil ^:nil num:nil
+#+PROPERTY: header-args :eval never-export
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="muse.css" />
+#+HTML_HEAD: <link rel="icon" href="/favicon.ico" sizes="any" />
+#+HTML_HEAD: <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+#+HTML_HEAD: <style>
+#+HTML_HEAD: .hero { display: flex; gap: 24px; align-items: center; margin: 24px 0 8px 0; }
+#+HTML_HEAD: .hero img { width: 132px; height: 132px; border-radius: 22%; flex: none; }
+#+HTML_HEAD: .hero .kicker { font-size: 13px; letter-spacing: .12em; color: #666; margin: 0; }
+#+HTML_HEAD: .hero .role { font-size: 18px; font-weight: bold; margin: 4px 0; }
+#+HTML_HEAD: .hero p { margin: 4px 0; line-height: 1.7; }
+#+HTML_HEAD: .hero .links a { margin-right: 14px; white-space: nowrap; }
+#+HTML_HEAD: @media (max-width: 560px) { .hero { flex-direction: column; align-items: flex-start; } }
+#+HTML_HEAD: </style>
+
+#+begin_export html
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4EJ3V5BG0Z"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4EJ3V5BG0Z', {
+    cookie_domain: 'none'
+  });
+</script>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "19668562332a4a18914824d1dca86d07"}'></script><!-- End Cloudflare Web Analytics -->
+
+<div class="hero">
+  <img src="images/icon/icon-512.png" alt="Letranger" />
+  <div>
+    <p class="kicker">PUBLICATIONS</p>
+    <p class="role">顏永進 Yung-Chin Yen, Ph.D.</p>
+    <p>教育部高中人工智慧教材、高中教科書，以及電腦化適性測驗與資訊教育相關的學術論文。</p>
+    <p class="links">
+      <a href="https://letranger.github.io/">← 回首頁</a>
+      <a href="about.html">關於我</a>
+      <a href="https://scholar.google.com/citations?user=K8yP4_IAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://orcid.org/0000-0001-8706-475X">ORCID</a>
+    </p>
+  </div>
+</div>
+#+end_export
+
+* 教育部高中人工智慧教材
+《和AI做朋友－相知篇》系列，公開於教育部教育大市集：
+- 揭秘生成式AI：[[https://market.cloud.edu.tw/resources/web/1841948][教材]]｜[[https://market.cloud.edu.tw/resources/web/1841952][教案]]
+- 【第二版】從0開始學AI：[[https://market.cloud.edu.tw/resources/web/1806219][高中教材]]｜[[https://market.cloud.edu.tw/resources/web/1806220][高中教案]]
+
+* 教科書
+- [[https://tkdbook.jyic.net/PC14110][《資訊科技》]]，台科大圖書
+
+* 開放教材
+- [[https://letranger.github.io/AI/][AI Notes: from Zero to Error]]（臺南一中 AI 選修教材）
+- Python、C++、Emacs 等教材請見[[https://letranger.github.io/][首頁]]的「開放教材」
+
+* 期刊論文
+- CY Lai, LJ Chen, YC Yen, KY Lin (2020). Impact of video annotation on undergraduate nursing students' communication performance and commenting behaviour during an online peer-assessment activity. /Australasian Journal of Educational Technology, 36/ (2), 71-88.
+- L Chin-Yuan, Y Yung-Chin (2018). Using mobile devices to support cognitive apprenticeship in clinical nursing practice – a case study. /Interactive Technology and Smart Education/.
+- WW Liao, RG Ho, YC Yen, HC Cheng (2012). The four-parameter logistic item response theory model as a robust method of estimating ability despite aberrant responses. /Social Behavior and Personality: an international journal, 40/ (10), 1679-1694.
+- YC Yen, RG Ho, WW Liao, LJ Chen (2012). Reducing the Impact of Inappropriate Items on Reviewable Computerized Adaptive Testing. /Journal of Educational Technology & Society, 15/ (2), 231-243.
+- YC Yen, RG Ho, WW Laio, LJ Chen, CC Kuo (2012). An empirical evaluation of the slip correction in the four parameter logistic models with computerized adaptive testing. /Applied Psychological Measurement, 36/ (2), 75-87.
+- YC Yen, RG Ho, LJ Chen, KY Chou, YL Chen (2010). Development and evaluation of a confidence-weighting computerized adaptive testing. /Journal of Educational Technology & Society, 13/ (3), 163-176.
+- LJ Chen, RG Ho, YC Yen (2010). Marking strategies in metacognition-evaluated computer-based testing. /Journal of Educational Technology & Society, 13/ (1), 246-259.
+- RG Ho, YC Yen (2005). Design and evaluation of an XML-based platform-independent computerized adaptive testing system. /IEEE Transactions on Education, 48/ (2), 230-237.
+
+* 研討會論文
+- L Peng-Chun, C Hsu-Chen, L Wen-Wei, Y Yung-Chin (2012). A study of the mobile technology literacy indicators in Taiwan. /Emerging Computation and Information teChnologies for Education/.
+- LJ Chen, RG Ho, YC Yen (2006). Effects of metacognition evaluated strategy on computer-based test system. /eLearn: World Conference on EdTech/, 1882-1890.
+- YC Yen, RG Ho, LJ Chen (2006). A Polytomous Computerized-Adaptive Testing that Rewards Partial Knowledge. /Frontiers in Artificial Intelligence and Applications, 151/, 629.
+- 顏永進、何榮桂 (2001)。資訊科技融入學習領域設計策略初探。國立台灣師範大學實習輔導處地方教育組主辦研討會。
+
+* 中文期刊文章
+- 顏永進 (2002)。資訊科技融入語文學習領域。《資訊與教育》。
+- 顏永進、何榮桂、吳正己 (2001)。我國大學校院遠距教育實施現況與問題。《視聽教育雙月刊》，43(2)，23-42。
+- 何榮桂、顏永進 (2001)。資訊融入健康與體育領域教學。《教師天地》，112，71-75。
+
+* 學位論文
+- 顏永進 (2010)。於可回溯電腦化適性測驗中加入 4PL 錯誤校正機制。臺灣師範大學資訊教育學系博士論文。
+- 顏永進 (2001)。XML-Based 跨平台 CAT 系統之設計與評估。臺灣師範大學資訊教育學系碩士論文。
+
+論文清單整理自 [[https://scholar.google.com/citations?user=K8yP4_IAAAAJ&hl=en][Google Scholar]]。
