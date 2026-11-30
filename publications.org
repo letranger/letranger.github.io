@@ -49,19 +49,19 @@
 </div>
 #+end_export
 
-* 教育部高中人工智慧教材
+* 教育部高中人工智慧教材 MOE High School AI Curriculum
 《和AI做朋友－相知篇》系列，公開於教育部教育大市集：
 - 揭秘生成式AI：[[https://market.cloud.edu.tw/resources/web/1841948][教材]]｜[[https://market.cloud.edu.tw/resources/web/1841952][教案]]
 - 【第二版】從0開始學AI：[[https://market.cloud.edu.tw/resources/web/1806219][高中教材]]｜[[https://market.cloud.edu.tw/resources/web/1806220][高中教案]]
 
-* 教科書
+* 教科書 Textbook
 - [[https://tkdbook.jyic.net/PC14110][《資訊科技》]]，台科大圖書
 
-* 開放教材
+* 開放教材 Open Courseware
 - [[https://letranger.github.io/AI/][AI Notes: from Zero to Error]]（臺南一中 AI 選修教材）
 - Python、C++、Emacs 等教材請見[[https://letranger.github.io/][首頁]]的「開放教材」
 
-* 期刊論文
+* 期刊論文 Journal Articles
 - CY Lai, LJ Chen, YC Yen, KY Lin (2020). Impact of video annotation on undergraduate nursing students' communication performance and commenting behaviour during an online peer-assessment activity. /Australasian Journal of Educational Technology, 36/ (2), 71-88.
 - L Chin-Yuan, Y Yung-Chin (2018). Using mobile devices to support cognitive apprenticeship in clinical nursing practice – a case study. /Interactive Technology and Smart Education/.
 - WW Liao, RG Ho, YC Yen, HC Cheng (2012). The four-parameter logistic item response theory model as a robust method of estimating ability despite aberrant responses. /Social Behavior and Personality: an international journal, 40/ (10), 1679-1694.
@@ -71,18 +71,18 @@
 - LJ Chen, RG Ho, YC Yen (2010). Marking strategies in metacognition-evaluated computer-based testing. /Journal of Educational Technology & Society, 13/ (1), 246-259.
 - RG Ho, YC Yen (2005). Design and evaluation of an XML-based platform-independent computerized adaptive testing system. /IEEE Transactions on Education, 48/ (2), 230-237.
 
-* 研討會論文
+* 研討會論文 Conference Papers
 - L Peng-Chun, C Hsu-Chen, L Wen-Wei, Y Yung-Chin (2012). A study of the mobile technology literacy indicators in Taiwan. /Emerging Computation and Information teChnologies for Education/.
 - LJ Chen, RG Ho, YC Yen (2006). Effects of metacognition evaluated strategy on computer-based test system. /eLearn: World Conference on EdTech/, 1882-1890.
 - YC Yen, RG Ho, LJ Chen (2006). A Polytomous Computerized-Adaptive Testing that Rewards Partial Knowledge. /Frontiers in Artificial Intelligence and Applications, 151/, 629.
 - 顏永進、何榮桂 (2001)。資訊科技融入學習領域設計策略初探。國立台灣師範大學實習輔導處地方教育組主辦研討會。
 
-* 中文期刊文章
+* 中文期刊文章 Articles in Chinese
 - 顏永進 (2002)。資訊科技融入語文學習領域。《資訊與教育》。
 - 顏永進、何榮桂、吳正己 (2001)。我國大學校院遠距教育實施現況與問題。《視聽教育雙月刊》，43(2)，23-42。
 - 何榮桂、顏永進 (2001)。資訊融入健康與體育領域教學。《教師天地》，112，71-75。
 
-* 學位論文
+* 學位論文 Theses
 - 顏永進 (2010)。於可回溯電腦化適性測驗中加入 4PL 錯誤校正機制。臺灣師範大學資訊教育學系博士論文。
 - 顏永進 (2001)。XML-Based 跨平台 CAT 系統之設計與評估。臺灣師範大學資訊教育學系碩士論文。
 
