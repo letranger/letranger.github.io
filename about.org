@@ -94,8 +94,8 @@
 - 國小教師
 
 * 專長與研究興趣 Expertise & Research Interests
-- 資訊教育、電腦化測驗、程式設計
-- 高中人工智慧教育、課程設計與教材研發
+- 測驗研究：電腦化適性測驗（Computerized Adaptive Testing）、試題反應理論（Item Response Theory）、教育測驗與評量
+- 資訊教育：高中人工智慧教育、程式設計教學、課程設計與教材研發
 
 * 講授課程 Courses Taught
 - 資訊科技概論
