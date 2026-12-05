@@ -103,7 +103,7 @@
 - 教育部高中人工智慧教材《和AI做朋友－相知篇》
   - [[https://market.cloud.edu.tw/resources/web/1841948][揭秘生成式AI（教材）]]｜[[https://market.cloud.edu.tw/resources/web/1841952][教案]]
   - [[https://market.cloud.edu.tw/resources/web/1806219][【第二版】從0開始學AI（高中教材）]]｜[[https://market.cloud.edu.tw/resources/web/1806220][高中教案]]
-- 高中教科書：[[https://tkdbook.jyic.net/PC14110][台科大圖書《資訊科技》]]
+- 高中教科書：[[https://tkdbook.jyic.net/loc=206.125.1.1.1][資訊科技 全 (Python版)]]
 ** 參與計畫 Projects
 - 教材研發計畫（協同主持人）
   - 國高中生成式AI補充教學資源發展計畫（第一期、第二期）
