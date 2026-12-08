@@ -90,7 +90,7 @@
 - [[https://letranger.github.io/PythonCourse/PythonBasic.html][Python基本教材]]｜[[https://letranger.github.io/PythonCourse/PythonAdvanced.html][Python進階教材]]
 - 資料分析：[[https://letranger.github.io/PythonCourse/Numpy.html][Numpy]]｜[[https://letranger.github.io/PythonCourse/Matplotlib.html][Matplotlib]]｜[[https://letranger.github.io/PythonCourse/Pandas.html][Pandas]]
 - 應用：[[https://letranger.github.io/PythonCourse/Crawler.html][Crawler: 網路資料解析與爬蟲]]｜[[https://letranger.github.io/PythonCourse/gui.html][GUI:Python的人機界面]]
-- Vibe Coding：[[https://letranger.github.io/PythonCourse/Week1.html][第 1 週：從踩坑到軟體開發]]｜[[https://letranger.github.io/PythonCourse/Week2.html][第 2 週：照規格，用 Codex 重做一次]]
+- Vibe Coding：[[https://letranger.github.io/PythonCourse/Week1.html][第 1 週：從踩坑到軟體開發]]｜[[https://letranger.github.io/PythonCourse/Week2.html][第 2 週：照規格開工，跑完第一輪]]｜[[https://letranger.github.io/PythonCourse/Week3.html][第 3 週：用 Codex 開發、除錯、加任務]]｜[[https://letranger.github.io/PythonCourse/Week1-2合併.html][兩節課壓縮版]]
 
 ** C++
 - [[https://letranger.github.io/CPP/BasicC++.html][C++ for TNFSH]]｜[[https://letranger.github.io/CPP/AdvanceC++.html][Advanced C++ Programming]]
