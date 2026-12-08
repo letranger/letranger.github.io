@@ -98,6 +98,9 @@
 ** Emacs & Org Mode
 - [[https://letranger.github.io/Emacs/EmacsNotes.html][Emacs]]｜[[https://letranger.github.io/Emacs/EmacsOrgMode.html][Emacs Org]]
 
+** 各學年度課程計畫 Course Plans
+- 115 學年度：[[https://letranger.github.io/PythonCourse/G10-Python/][高一多元選修：Python（Python簡介、Python for AI）]]｜[[https://letranger.github.io/AI/G11-AI/][高二多元選修：AI偵探社 I、II]]
+
 * 經歷與著作 Experience & Publications
 ** 著作 Publications
 - 教育部高中人工智慧教材《和AI做朋友－相知篇》
