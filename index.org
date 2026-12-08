@@ -100,6 +100,8 @@
 
 ** 各學年度課程計畫 Course Plans
 - 115 學年度：[[https://letranger.github.io/PythonCourse/G10-Python/][高一多元選修：Python（Python簡介、Python for AI）]]｜[[https://letranger.github.io/AI/G11-AI/][高二多元選修：AI偵探社 I、II]]
+- 114 學年度：[[https://letranger.github.io/PythonCourse/114/Python入門.html][Python 入門]]｜[[https://letranger.github.io/AI/114/AI抽靈籤-學測卜聖卦.html][AI抽靈籤 學測卜聖卦]]
+- 113 學年度：[[https://letranger.github.io/AI/113/當AI遇上股票.html][當AI遇上股票]]
 
 * 經歷與著作 Experience & Publications
 ** 著作 Publications
