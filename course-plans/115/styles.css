@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+/* Base reveal.js styles
+ *
+ * Copy this file as styles.css for each new presentation.
+ * Customize the CSS variables (especially colors) for your theme.
+ *
+ * IMPORTANT: All font sizes use pt (points) for predictable sizing.
+ * Base text is intentionally small (16pt) to fit content-heavy slides.
+ * Use .text-lg, .text-xl, etc. classes when slides have less content.
+ */
+
+/* ===========================================
+   CSS VARIABLES - Customize these for each presentation
+   =========================================== */
+:root {
+  /* ===========================================
+     BACKGROUND COLORS
+     For dark presentations, change to dark colors (e.g., #1a1a2e, #0d1117)
+     Then update --text-color and --muted-color to light colors below.
+     =========================================== */
+  --background-color: #fbf9f4;              /* Main slide background */
+  --section-divider-bg: #1b5e3a;            /* Section divider background (set different for contrast) */
+
+  /* Typography - ALWAYS use pt for font sizes */
+  --heading-font: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --body-font: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --base-font-size: 32px;   /* Only px value - sets reveal.js base */
+  --text-size: 19pt;        /* Base body text - intentionally small */
+  --h1-size: 48pt;
+  --h2-size: 34pt;
+  --h3-size: 24pt;
+  --footnote-size: 11pt;
+
+  /* Colors - CUSTOMIZE THESE */
+  --primary-color: #1b5e3a;    /* Main accent color */
+  --secondary-color: #d9a441;  /* Secondary accent */
+  --text-color: #24302a;          /* Main text - use light color (e.g., #f0f0f0) for dark backgrounds */
+  --muted-color: #5f6b64;         /* Secondary text - use lighter color for dark backgrounds */
+  --line-color: #333;          /* Decorative lines */
+
+  /* Layout */
+  --slide-padding: 60px;
+  --slide-padding-top: 40px;
+  --content-gap: 30px;
+
+  /* Boxes & Borders */
+  --box-radius: 8px;           /* Set to 0 for sharp corners */
+  --box-bg: #f5f5f5;
+  --box-border: #ddd;
+  --accent-border-width: 6px;
+
+  /* Callout colors */
+  --blue: #2196F3;
+  --blue-bg: #e3f2fd;
+  --blue-border: #90caf9;
+
+  --orange: #ff9800;
+  --orange-bg: #fff3e0;
+  --orange-border: #ffcc80;
+
+  --green: #4caf50;
+  --green-bg: #e8f5e9;
+  --green-border: #a5d6a7;
+
+  --gray: #666;
+  --gray-bg: #f5f5f5;
+  --gray-border: #bdbdbd;
+}
+
+/* ===========================================
+   BASE STYLES - Override reveal.js defaults
+   =========================================== */
+
+.reveal {
+  font-family: var(--body-font);
+  font-size: var(--base-font-size);
+}
+
+/* Apply background colors */
+.reveal-viewport {
+  background-color: var(--background-color);
+}
+
+/* Section divider background via data-state */
+.reveal-viewport.is-section-divider .slide-background.present {
+  background-color: var(--section-divider-bg) !important;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+  font-family: var(--heading-font);
+  text-transform: none;
+  color: var(--text-color);
+}
+
+.reveal h1 { font-size: var(--h1-size); }
+.reveal h2 { font-size: var(--h2-size); }
+.reveal h3 { font-size: var(--h3-size); }
+
+.reveal p,
+.reveal li,
+.reveal .callout,
+.reveal blockquote {
+  font-size: var(--text-size);
+  color: var(--text-color);
+}
+
+/* Prevent double-sizing for nested elements */
+.reveal .callout p,
+.reveal .callout li,
+.reveal blockquote p {
+  font-size: inherit;
+}
+
+/* ===========================================
+   SLIDE LAYOUT
+   =========================================== */
+
+.reveal .slides section {
+  height: 100%;
+  display: flex !important;
+  flex-direction: column !important;
+  padding: var(--slide-padding-top) var(--slide-padding) var(--slide-padding) var(--slide-padding) !important;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* Vertical stack wrapper - no padding, just pass through */
+.reveal .slides section.stack {
+  padding: 0 !important;
+}
+
+/* Content area - fills remaining space */
+.reveal .slides section > .content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: var(--content-gap);
+  text-align: left;
+}
+
+/* Footnotes at bottom */
+.reveal .slides section > .footnote {
+  position: absolute;
+  bottom: 15px;
+  left: var(--slide-padding);
+  right: var(--slide-padding);
+  font-size: var(--footnote-size);
+  color: var(--muted-color);
+}
+
+/* ===========================================
+   SECTION DIVIDERS - Centered title slides
+   =========================================== */
+
+.reveal .slides section.section-divider {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center;
+}
+
+.reveal .slides section.section-divider h1 {
+  font-size: 56pt;
+  text-align: center;
+}
+
+.reveal .slides section.section-divider p {
+  font-size: 20pt;
+  color: var(--muted-color);
+}
+
+/* ===========================================
+   TEXT SIZE UTILITIES
+
+   Base text is 16pt - use these to scale UP when
+   slides have less content and you want to fill space.
+   =========================================== */
+
+.text-lg { font-size: 18pt !important; }   /* Slightly larger */
+.text-xl { font-size: 20pt !important; }   /* Medium emphasis */
+.text-2xl { font-size: 24pt !important; }  /* Strong emphasis */
+.text-3xl { font-size: 28pt !important; }  /* Very large */
+.text-4xl { font-size: 32pt !important; }  /* Maximum body text */
+
+/* Other text utilities */
+.text-muted { color: var(--muted-color) !important; }
+.text-center { text-align: center !important; }
+.text-uppercase { text-transform: uppercase; letter-spacing: 0.1em; }
+.font-light { font-weight: 300; }
+.font-bold { font-weight: 600; }
+
+/* ===========================================
+   BOXES / CONTAINERS
+   =========================================== */
+
+/* Basic box - filled background with border */
+.box {
+  background: var(--box-bg);
+  border: 1px solid var(--box-border);
+  border-radius: var(--box-radius);
+  padding: 20px;
+  margin: 10px 0;
+}
+
+/* Outlined box - border only, no fill */
+.box-outlined {
+  border: 1px solid var(--box-border);
+  border-radius: var(--box-radius);
+  padding: 20px;
+  margin: 10px 0;
+}
+
+/* ===========================================
+   BLOCKQUOTES
+   =========================================== */
+
+.reveal blockquote {
+  border-left: 4px solid var(--primary-color);
+  padding-left: 20px;
+  margin: 20px 0;
+  font-style: italic;
+  background: none;
+  box-shadow: none;
+  width: 100%;
+  max-width: none;
+}
+
+.reveal blockquote cite {
+  display: block;
+  margin-top: 10px;
+  font-style: normal;
+  color: var(--muted-color);
+}
+
+/* ===========================================
+   CALLOUTS - Accent-bordered containers
+   =========================================== */
+
+.callout {
+  border-left: var(--accent-border-width) solid var(--primary-color);
+  padding: 15px 20px;
+  margin: 15px 0;
+  background: #f9f9f9;
+  border-radius: var(--box-radius);
+}
+
+/* Color variants */
+.callout-blue {
+  border-left-color: var(--blue);
+  background: var(--blue-bg);
+}
+
+.callout-orange {
+  border-left-color: var(--orange);
+  background: var(--orange-bg);
+}
+
+.callout-green {
+  border-left-color: var(--green);
+  background: var(--green-bg);
+}
+
+.callout-gray {
+  border-left-color: var(--gray);
+  background: var(--gray-bg);
+}
+
+/* Bordered variant - adds border on all sides */
+.callout-bordered {
+  border: 1px solid var(--box-border);
+  border-left: var(--accent-border-width) solid var(--primary-color);
+}
+
+.callout-bordered.callout-blue {
+  border-color: var(--blue-border);
+  border-left-color: var(--blue);
+}
+
+.callout-bordered.callout-orange {
+  border-color: var(--orange-border);
+  border-left-color: var(--orange);
+}
+
+.callout-bordered.callout-green {
+  border-color: var(--green-border);
+  border-left-color: var(--green);
+}
+
+.callout-bordered.callout-gray {
+  border-color: var(--gray-border);
+  border-left-color: var(--gray);
+}
+
+/* Top border variant */
+.callout-top {
+  border-left: none;
+  border-top: var(--accent-border-width) solid var(--primary-color);
+}
+
+.callout-top.callout-blue { border-top-color: var(--blue); }
+.callout-top.callout-orange { border-top-color: var(--orange); }
+.callout-top.callout-green { border-top-color: var(--green); }
+.callout-top.callout-gray { border-top-color: var(--gray); }
+
+/* ===========================================
+   OPTIONAL: TITLE WITH UNDERLINE
+
+   Add this to presentations where you want
+   a line under the slide title.
+   =========================================== */
+
+/*
+.reveal .slides section > h1,
+.reveal .slides section > h2 {
+  flex-shrink: 0;
+  margin: 0;
+  padding-bottom: 15px;
+  border-bottom: 2px solid var(--line-color);
+}
+*/
+
+/* ===========================================
+   OPTIONAL: DECORATIVE ELEMENTS
+   =========================================== */
+
+/* Top decorative line on all slides */
+/*
+.reveal .slides section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--primary-color);
+}
+*/
+
+/* Bottom decorative line */
+/*
+.reveal .slides section::after {
+  content: '';
+  position: absolute;
+  bottom: 40px;
+  left: var(--slide-padding);
+  right: var(--slide-padding);
+  height: 2px;
+  background: var(--line-color);
+}
+*/
+
+
+/* ===========================================
+   115 學年度課程簡介：自訂元件
+   =========================================== */
+.reveal .slides section > h2 { color: #1b5e3a; font-weight: 900; margin-bottom: 14px; }
+.reveal strong { color: #1b5e3a; }
+.reveal .kicker { font-size: 16.5pt; font-weight: 700; color: #8a5a00; letter-spacing: 0.08em; margin: 0 0 4px 0; }
+.reveal .lead { font-size: 22.9pt; color: #5f6b64; margin: 0 0 14px 0; }
+
+/* 封面 */
+.reveal .slides section.cover { background: #1b5e3a; display: flex !important; flex-direction: column; justify-content: center; height: 100%; padding: 60px 90px; }
+.reveal .cover h1 { color: #fff; font-size: 55.9pt; font-weight: 900; line-height: 1.25; margin: 0 0 18px 0; }
+.reveal .cover .sub { color: #f3d9a4; font-size: 27.9pt; font-weight: 500; margin: 0 0 40px 0; }
+.reveal .cover .meta { color: #d5e6dc; font-size: 19.1pt; margin: 0; }
+
+/* 四學期架構 */
+.reveal .track { display: grid; grid-template-columns: 1fr 34px 1fr 34px 1fr 34px 1fr; align-items: stretch; }
+.reveal .term { border-radius: 12px; padding: 14px 16px; background: #e8f2ec; border: 2px solid #7fb08f; }
+.reveal .term.g11 { background: #fdf3e3; border-color: #d9a441; }
+.reveal .term .when { font-size: 15.2pt; font-weight: 700; color: #5f6b64; margin: 0; }
+.reveal .term .name { font-size: 24.1pt; font-weight: 900; color: #1b5e3a; margin: 2px 0 8px 0; line-height: 1.25; }
+.reveal .term.g11 .name { color: #8a5a00; }
+.reveal .term p.what { font-size: 16.5pt; line-height: 1.45; margin: 0 0 8px 0; color: #24302a; }
+.reveal .term p.out { font-size: 15.9pt; font-weight: 700; margin: 0; color: #24302a; border-top: 1px dashed #9db5a6; padding-top: 6px; }
+.reveal .arrow { display: flex; align-items: center; justify-content: center; color: #9db5a6; font-size: 25.4pt; }
+.reveal .gradebar { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; margin-bottom: 8px; }
+.reveal .gradebar div { text-align: center; font-size: 17.8pt; font-weight: 700; color: #fff; background: #1b5e3a; border-radius: 8px; padding: 4px 0; }
+.reveal .gradebar div.g11 { background: #b8842a; }
+.reveal .thread { margin-top: 14px; background: #fff; border: 1px solid #dcd7c9; border-radius: 10px; padding: 10px 18px; }
+.reveal .thread p { font-size: 17.8pt; margin: 3px 0; }
+
+/* 卡片 */
+.reveal .card { background: #fff; border: 1px solid #dcd7c9; border-radius: 12px; padding: 16px 20px; }
+.reveal .card h3 { font-size: 22.9pt; font-weight: 900; color: #1b5e3a; margin: 0 0 8px 0; }
+.reveal .card.amber h3 { color: #8a5a00; }
+.reveal .card p, .reveal .card li { font-size: 17.8pt; line-height: 1.5; }
+.reveal .card ul { margin: 0 0 0 1.1em; }
+.reveal .card.top { border-top: 6px solid #1b5e3a; }
+.reveal .card.top.amber { border-top-color: #d9a441; }
+.reveal .num { font-size: 38.1pt; font-weight: 900; color: #d9a441; line-height: 1; margin: 0 0 4px 0; }
+
+/* 之前／今年 */
+.reveal .vs { display: grid; grid-template-columns: 1fr 50px 1.25fr; align-items: stretch; }
+.reveal .before { background: #efece4; border-radius: 12px; padding: 16px 20px; }
+.reveal .before h3 { font-size: 20.3pt; color: #5f6b64; font-weight: 700; margin: 0 0 8px 0; }
+.reveal .before p, .reveal .before li { font-size: 17.8pt; color: #5f6b64; line-height: 1.5; }
+.reveal .after { background: #e8f2ec; border: 2px solid #1b5e3a; border-radius: 12px; padding: 16px 20px; }
+.reveal .after h3 { font-size: 20.3pt; color: #1b5e3a; font-weight: 900; margin: 0 0 8px 0; }
+.reveal .after p, .reveal .after li { font-size: 18.4pt; line-height: 1.5; }
+.reveal .before ul, .reveal .after ul { margin: 0 0 0 1.1em; }
+
+/* 表格 */
+.reveal table.plain { width: 100%; border-collapse: collapse; margin: 0; }
+.reveal table.plain th { font-size: 16.5pt; background: #1b5e3a; color: #fff; padding: 6px 10px; text-align: left; border: none; }
+.reveal table.plain td { font-size: 17.1pt; padding: 6px 10px; border-bottom: 1px solid #dcd7c9; vertical-align: top; }
+
+/* 截圖 */
+.reveal .shot { text-align: center; }
+.reveal .shot img { width: 100%; border: 1px solid #cfcabb; border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,.10); margin: 0; }
+.reveal .shot p { font-size: 16.5pt; margin: 6px 0 0 0; }
+.reveal .shot p b { color: #1b5e3a; }
+.reveal .flow img { max-width: 100%; margin: 0; }
+
+/* 時間軸 */
+.reveal .years { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 14px; }
+.reveal .year { background: #efece4; border-radius: 12px; padding: 12px 16px; }
+.reveal .year.now { background: #fdf3e3; border: 2px solid #d9a441; }
+.reveal .year .y { font-size: 15.2pt; font-weight: 700; color: #5f6b64; margin: 0; }
+.reveal .year .t { font-size: 22.9pt; font-weight: 900; margin: 2px 0 4px 0; color: #24302a; }
+.reveal .year.now .t { color: #8a5a00; }
+.reveal .year p.d { font-size: 16.5pt; margin: 0; line-height: 1.45; }
+.reveal .tag { display: inline-block; font-size: 15.2pt; font-weight: 700; background: #1b5e3a; color: #fff; border-radius: 20px; padding: 2px 12px; margin: 0 6px 6px 0; }
+.reveal .tag.amber { background: #b8842a; }
+
+/* 內容在標題下方的空間裡垂直置中，避免下方留一大片空白 */
+.reveal .slides section > .content { justify-content: center; padding-bottom: 26px; }
+
+/* 細部調整 */
+.reveal .callout p { line-height: 1.4; }
+.reveal .term p.what { font-size: 15.5pt; }
+.reveal .term p.out { font-size: 15pt; line-height: 1.35; }
+.reveal .shot p { font-size: 16pt; line-height: 1.45; margin-top: 10px; }
+.reveal .card p, .reveal .card li, .reveal .before li, .reveal .after li { line-height: 1.45; }
+.reveal p { line-height: 1.4; }
+.reveal .year .y { margin-bottom: 4px; }
+.reveal .year .t { line-height: 1.25; margin-bottom: 6px; }
+.reveal .term .when { margin-bottom: 2px; }
+.reveal table.plain td { font-size: 16pt; }
+.reveal table.plain td:first-child, .reveal table.plain th:first-child { white-space: nowrap; }
+.reveal a { color: #1b5e3a; text-decoration: underline; }
