@@ -351,7 +351,45 @@
         </div>
       </section>
 
-      <!-- 12 總結 -->
+      <!-- 12 EXO -->
+      <section id="exo">
+        <p class="kicker">改變三｜高二的 AI 課</p>
+        <h2>EXO：三台 Mac mini 組成的校內語言模型叢集</h2>
+        <div class="content">
+          <div style="display: grid; grid-template-columns: 0.82fr 1.5fr; gap: 26px; align-items: stretch;">
+            <div class="shot" style="display:flex; flex-direction:column;">
+              <img src="images/exo-cluster.jpg" alt="放在資訊教室裡的 EXO 叢集" style="flex:1; object-fit: cover; min-height: 0;">
+              <p>3 台 Mac mini（M4 Pro）・共 160 GB<br>以 Thunderbolt 5 兩兩相連</p>
+            </div>
+            <div>
+              <div class="exo-flow">
+                <div class="node">學生的程式或網頁<span>OpenAI 相容 API</span></div>
+                <div class="arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                <div class="node gate">LiteLLM 閘道<span>分配金鑰・用量統計</span></div>
+                <div class="arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                <div class="cluster">
+                  <div class="node big">gpt-oss-120b<span>Exo-02＋Exo-03，各 48 GB，每層對半同時算</span></div>
+                  <div class="node small">gpt-oss-20b<span>Exo-01，64 GB，單獨執行</span></div>
+                </div>
+              </div>
+              <table class="plain" style="margin-top: 14px;">
+                <tr><th>模型</th><th>規模</th><th>單人速度</th><th>適合</th></tr>
+                <tr><td><strong>gpt-oss-120b</strong></td><td>1200 億參數</td><td>68 tok/s</td><td>專題、需要準確度的應用</td></tr>
+                <tr><td><strong>gpt-oss-20b</strong></td><td>200 億參數</td><td>74 tok/s</td><td>全班同時練習、簡單問答</td></tr>
+              </table>
+              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px;">
+                <div class="stat"><b>~110</b> tok/s<span>每個模型多人同時的總產量</span></div>
+                <div class="stat"><b>約 5 人</b><span>同時使用超過才開始排隊</span></div>
+                <div class="stat"><b>免費</b><span>不用外部金鑰，資料留在校內</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="text-muted" style="font-size: 12.5pt; margin: 10px 0 0 0;">速度為 2026 年 11 月實測，串流輸出 800 tokens。兩個模型都是 OpenAI 開源模型，目前只支援文字生成。</p>
+        </div>
+        <aside class="notes">EXO 是開源的分散式推論軟體。120b 壓縮後約 63 GB，單台放不下，所以兩台各算每一層的一半。</aside>
+      </section>
+
+      <!-- 13 總結 -->
       <section id="summary">
         <p class="kicker">總結</p>
         <h2>今年的三個改變</h2>
