@@ -22,9 +22,6 @@
 
 #+begin_export html
 <a href="https://hits.sh/letranger.github.io/index.html/"><img align="right" alt="Hits" src="https://hits.sh/letranger.github.io/index.html.svg"/></a>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js"
- data-cf-beacon='{\"token\": \"9a2c4a30114b4b29a64e2b1b61e55693\"}'></script>
-
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4EJ3V5BG0Z"></script>
 <script>
