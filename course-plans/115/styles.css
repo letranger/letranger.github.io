@@ -458,3 +458,12 @@
 .reveal .stat { background: #fff; border: 1px solid #dcd7c9; border-radius: 10px; padding: 8px 12px; font-size: 13pt; color: #24302a; line-height: 1.35; }
 .reveal .stat b { font-size: 22pt; font-weight: 900; color: #b8842a; }
 .reveal .stat span { display: block; font-size: 12pt; color: #5f6b64; }
+
+/* 可點開的連結 */
+.reveal .links { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+.reveal a.chip { font-size: 13pt; font-weight: 700; color: #1b5e3a; background: #fff; border: 1.5px solid #7fb08f; border-radius: 20px; padding: 3px 14px; text-decoration: none; line-height: 1.5; }
+.reveal a.chip:hover { background: #1b5e3a; color: #fff; }
+.reveal a.chip i { font-size: 10.5pt; margin-right: 3px; }
+.reveal .shot a { text-decoration: none; }
+.reveal .shot a img:hover { box-shadow: 0 0 0 3px #d9a441; }
+.reveal .year .t a { color: inherit; text-decoration: underline; text-decoration-color: #b9b3a2; }
