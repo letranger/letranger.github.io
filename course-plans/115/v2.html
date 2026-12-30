@@ -29,17 +29,18 @@
     .reveal .scale b { display: block; font-size: 21pt; color: #1b5e3a; }
     .reveal .topics { margin-top: 16px; }
     .reveal .topics p { font-size: 16pt; margin: 0 0 8px 0; }
-    .reveal .gantt { display: grid; grid-template-columns: 150px 220px 1fr 300px; gap: 10px 12px; align-items: stretch; }
-    .reveal .gantt > div { border-radius: 10px; padding: 10px 14px; font-size: 17pt; line-height: 1.35; display: flex; align-items: center; color: #24302a; }
-    .reveal .gantt .h { font-size: 16pt; font-weight: 700; color: #5f6b64; padding: 0 0 2px 0; justify-content: center; border-bottom: 2px solid #dcd7c9; border-radius: 0; }
-    .reveal .gantt .t { background: #1b5e3a; color: #fff; font-size: 22pt; font-weight: 900; justify-content: center; }
-    .reveal .gantt .t.g11 { background: #8a5a00; }
-    .reveal .gantt .work { background: #e8f2ec; }
-    .reveal .gantt .work.g11 { background: #fdf3e3; }
-    .reveal .gantt .eval { background: #d9a441; font-weight: 700; justify-content: center; text-align: center; }
-    .reveal .gantt .none { border: 1.5px dashed #b9b3a2; color: #6b756e; justify-content: center; }
-    .reveal .legend { font-size: 15pt; margin: 14px 0 0 0; color: #5f6b64; }
-    .reveal .legend i { color: #d9a441; margin-right: 6px; }
+    /* 各學期主要活動 */
+    .reveal .acts { display: flex; align-items: stretch; gap: 8px; }
+    .reveal .acts .act { flex: 1 1 0; background: #e8f2ec; border: 2px solid #7fb08f; border-radius: 12px; padding: 18px 10px; text-align: center; }
+    .reveal .acts .act i { font-size: 30pt; color: #1b5e3a; }
+    .reveal .acts .act .w { font-size: 14pt; font-weight: 700; color: #5f6b64; margin: 10px 0 0 0; }
+    .reveal .acts .act .n { font-size: 20pt; font-weight: 900; color: #1b5e3a; margin: 8px 0 4px 0; line-height: 1.25; }
+    .reveal .acts .act .d { font-size: 15pt; margin: 0; line-height: 1.4; }
+    .reveal .acts > .arrow { flex: 0 0 18px; font-size: 18pt; }
+    .reveal .g2 .acts .act { background: #fdf3e3; border-color: #d9a441; }
+    .reveal .g2 .acts .act i, .reveal .g2 .acts .act .n { color: #8a5a00; }
+    .reveal .extra { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
+    .reveal .extra .card p { margin: 0; font-size: 18pt; }
     .reveal .steps { display: flex; flex-direction: column; gap: 14px; }
     .reveal .steps .card { flex: 1; display: grid; grid-template-columns: 52px 1fr; align-items: center; padding: 12px 18px; }
     .reveal .steps .num { margin: 0; }
@@ -64,7 +65,7 @@
         <aside class="notes">【約 10 秒】各位委員好，我是臺南一中資訊科技老師顏永進。今天先用一頁回顧課程，再報告上次委員要求的教學成效評估。</aside>
       </section>
 
-      <!-- 2 課程回顧（約 45 秒） -->
+      <!-- 2 課程回顧（約 15 秒） -->
       <section id="structure">
         <p class="kicker">課程回顧</p>
         <h2>四個學期，從「會寫」到「做出應用」</h2>
@@ -106,27 +107,104 @@
             <p class="text-xl" style="margin:0;">期初報告時委員建議：<strong>加上教學成效評估</strong>。</p>
           </div>
         </div>
-        <aside class="notes">【約 45 秒】課程分四個學期。高一上學 Python 基礎，高一下用 Python 處理資料、串接 AI，做出一個公開上線的網站。高二進入 AI 偵探社，上學期學 AI 模型，下學期學生成式 AI，並接上校內的語言模型。每個學期學生都會留下作品，但作品只能看出做了什麼，看不出每個主題學會了多少。上次委員提醒要做教學成效評估，就是要補上這一塊。</aside>
+        <aside class="notes">【約 15 秒】課程分四個學期，高一學 Python，高二進入 AI 偵探社。期初報告時，委員建議加上教學成效評估，我先簡單說明每學期的活動，再報告評估的做法。</aside>
       </section>
 
-      <!-- 3 每學期要做的事（約 25 秒） -->
-      <section id="schedule">
-        <p class="kicker">課程與評估時程</p>
-        <h2>每學期要做的事</h2>
+      <!-- 3 高一上｜Python入門 -->
+      <section id="t1">
+        <p class="kicker">高一上｜Python入門</p>
+        <h2>從零開始，學會自己寫程式</h2>
         <div class="content">
-          <div class="gantt">
-            <div class="h"></div><div class="h">期初</div><div class="h">學期中</div><div class="h">期末</div>
-            <div class="t">高一上</div><div class="none">未施測</div><div class="work">Python 基礎、每週線上解題</div><div class="eval">問卷調查</div>
-            <div class="t">高一下</div><div class="eval">認知評量</div><div class="work">網站每週加一頁、Vibe Coding</div><div class="eval">認知評量＋期末專題</div>
-            <div class="t g11">高二上</div><div class="eval">認知評量</div><div class="work g11">AI偵探社I：八個任務、硬體實作週</div><div class="eval">認知評量＋期末專題</div>
-            <div class="t g11">高二下</div><div class="eval">認知評量</div><div class="work g11">AI偵探社II：十一個任務、硬體實作週</div><div class="eval">認知評量＋期末專題</div>
+          <div class="acts">
+            <div class="act"><i class="fa-solid fa-font"></i><p class="n">基礎語法</p><p class="d">變數、輸入輸出、運算</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-code-branch"></i><p class="n">流程控制</p><p class="d">條件判斷、迴圈</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-box-open"></i><p class="n">容器</p><p class="d">把多筆資料放在一起處理</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-puzzle-piece"></i><p class="n">函式與遞迴</p><p class="d">把程式拆成小塊來用</p></div>
           </div>
-          <p class="legend"><i class="fa-solid fa-square"></i>評估學習成效的時間點</p>
+          <div class="extra">
+            <div class="card"><p><strong>每週線上解題</strong>　全學期 67 題</p></div>
+            <div class="card"><p><strong>上機測驗</strong>　期中、期末各一次</p></div>
+          </div>
         </div>
-        <aside class="notes">【約 25 秒】這張表是每學期要做的事。中間是上課的內容，黃色的是評估的時間點。從高一下開始，每學期都是同樣的節奏：期初先評量，中間上課、做作品，期末再評量一次，並完成期末專題。</aside>
+        <aside class="notes">【約 15 秒】高一上從零開始學 Python，每週都有線上解題，全學期 67 題，期中、期末都是上機測驗，目標是學生能自己把程式寫出來。</aside>
       </section>
 
-      <!-- 4 評估規畫（約 50 秒） -->
+      <!-- 4 高一下｜Python for AI -->
+      <section id="t2">
+        <p class="kicker">高一下｜Python for AI</p>
+        <h2>每位學生做出自己的網站</h2>
+        <div class="content">
+          <div class="acts">
+            <div class="act"><i class="fa-solid fa-globe"></i><p class="w">第 1～3 週</p><p class="n">網站上線</p><p class="d">GitHub、Streamlit</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-chart-line"></i><p class="w">第 4～9 週</p><p class="n">每週加一頁</p><p class="d">數字、資料、圖表、爬蟲、AI 助手</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-person-chalkboard"></i><p class="w">第 10 週</p><p class="n">期中展示</p><p class="d">展示目前的網站</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-users-gear"></i><p class="w">第 11～14 週</p><p class="n">Vibe Coding</p><p class="d">小組照規格，帶著 AI 開發</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-flag-checkered"></i><p class="w">第 15～18 週</p><p class="n">期末專題</p><p class="d">換新主題，<br>從頭做一次</p></div>
+          </div>
+          <div class="extra">
+            <div class="card"><p><strong>一個主題</strong>　每人選一份自己有興趣的公開資料</p></div>
+            <div class="card"><p><strong>一個網站</strong>　整學期的作業累積成一個公開網址</p></div>
+          </div>
+        </div>
+        <aside class="notes">【約 20 秒】高一下每位學生選一份有興趣的公開資料，整學期做一個網站，每學一個主題就加一頁。期中之後分組學 Vibe Coding，照規格帶著 AI 開發，期末再換新主題，從頭做一次。</aside>
+      </section>
+
+      <!-- 5 高二上｜AI偵探社I：AI入門 -->
+      <section id="t3" class="g2">
+        <p class="kicker">高二上｜AI偵探社I：AI入門</p>
+        <h2>用 AI 查案：誰入侵了 403 電腦教室？</h2>
+        <div class="content">
+          <div class="acts">
+            <div class="act"><i class="fa-solid fa-table"></i><p class="n">整理證據</p><p class="d">資料前處理、距離</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-chart-line"></i><p class="n">找出線索</p><p class="d">迴歸、分類、分群</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-image"></i><p class="n">辨識影像</p><p class="d">CNN、YOLO</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-wave-square"></i><p class="n">分析序列</p><p class="d">LSTM</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-flag-checkered"></i><p class="n">期末專題</p><p class="d">自選題目，<br>作品部署上線</p></div>
+          </div>
+          <div class="extra">
+            <div class="card"><p><strong>八個任務</strong>　每個任務用一種技術，分析一項證據</p></div>
+            <div class="card"><p><strong>硬體實作週</strong>　用 Python 控制 micro:bit 燈條</p></div>
+          </div>
+        </div>
+        <aside class="notes">【約 20 秒】高二上用一個案件貫穿整學期：誰入侵了電腦教室？學生完成八個任務，每個任務用一種 AI 技術分析一項證據，中間有一週硬體實作，期末自選題目，把模型放進網頁。</aside>
+      </section>
+
+      <!-- 6 高二下｜AI偵探社II：生成式AI -->
+      <section id="t4" class="g2">
+        <p class="kicker">高二下｜AI偵探社II：生成式AI</p>
+        <h2>繼續查案：這份證據是真的，還是生成的？</h2>
+        <div class="content">
+          <div class="acts">
+            <div class="act"><i class="fa-solid fa-language"></i><p class="n">語言模型</p><p class="d">詞嵌入、N-Gram、Transformer</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-comments"></i><p class="n">提示工程</p><p class="d">學會把需求說清楚</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-robot"></i><p class="n">RAG、<br>AI 代理人</p><p class="d">依指定資料回答、<br>自動完成工作</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-wand-magic-sparkles"></i><p class="n">影像生成</p><p class="d">VAE、GAN、Diffusion</p></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+            <div class="act"><i class="fa-solid fa-flag-checkered"></i><p class="n">期末專題</p><p class="d">偵探社的 AI 助理</p></div>
+          </div>
+          <div class="extra">
+            <div class="card"><p><strong>校內語言模型</strong>　學生直接呼叫，不需要外部金鑰</p></div>
+            <div class="card"><p><strong>硬體實作週</strong>　用一句話設定燈光</p></div>
+          </div>
+        </div>
+        <aside class="notes">【約 20 秒】高二下同一個故事繼續，改問：這份證據是真的，還是生成的？學生從語言模型學到 RAG、AI 代理人和影像生成，期末用校內的語言模型，做出偵探社的 AI 助理。</aside>
+      </section>
+
+      <!-- 7 評估規畫（約 40 秒） -->
       <section id="evaluation">
         <p class="kicker">回應委員建議｜教學成效評估</p>
         <h2>從下學期開始，每學期期初、期末各評一次</h2>
@@ -157,10 +235,10 @@
             </div>
           </div>
         </div>
-        <aside class="notes">【約 50 秒】評估分三段進行。高一上的課已經接近尾聲，來不及做期初評量，所以這學期先在期末做一次問卷調查，了解學生的學習情形和對課程的回饋。從高一下開始，每學期的期初和期末各做一次認知評量，針對該學期的學習主題，比較學生前後的了解程度。明年的高二也用同樣的做法，上、下學期都有期初和期末評量。</aside>
+        <aside class="notes">【約 35 秒】接著是教學成效評估。高一上的課已接近尾聲，這學期先在期末做一次問卷調查。從高一下開始，每學期的期初和期末各做一次認知評量，比較學生對各個學習主題的了解程度。明年的高二也用同樣的做法。</aside>
       </section>
 
-      <!-- 5 認知評量怎麼做（約 50 秒） -->
+      <!-- 8 認知評量怎麼做（約 35 秒） -->
       <section id="method">
         <p class="kicker">回應委員建議｜教學成效評估</p>
         <h2>認知評量：同一份題目，期初、期末各問一次</h2>
@@ -192,7 +270,7 @@
             </div>
           </div>
         </div>
-        <aside class="notes">【約 50 秒】做法很簡單。把該學期的學習主題列出來，每個主題問一題：你對它了解多少？從沒聽過到能教別人，分成五級。期初問一次，記下學生的起點；期末用同一份題目再問一次，逐一主題比較前後差距。這樣不只知道學生整體有沒有進步，也看得出哪個主題進步最少，下一次上課就優先調整那個主題。以上是我的報告，謝謝各位委員。</aside>
+        <aside class="notes">【約 35 秒】做法很簡單：每個主題問一題，你對它了解多少？從沒聽過到能教別人，分成五級。期初、期末用同一份題目各問一次，就能看出每個主題進步多少，進步最少的，下一輪優先調整。以上是我的報告，謝謝各位委員。</aside>
       </section>
 
     </div>
