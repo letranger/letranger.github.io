@@ -29,6 +29,17 @@
     .reveal .scale b { display: block; font-size: 21pt; color: #1b5e3a; }
     .reveal .topics { margin-top: 16px; }
     .reveal .topics p { font-size: 16pt; margin: 0 0 8px 0; }
+    .reveal .gantt { display: grid; grid-template-columns: 150px 220px 1fr 300px; gap: 10px 12px; align-items: stretch; }
+    .reveal .gantt > div { border-radius: 10px; padding: 10px 14px; font-size: 17pt; line-height: 1.35; display: flex; align-items: center; color: #24302a; }
+    .reveal .gantt .h { font-size: 16pt; font-weight: 700; color: #5f6b64; padding: 0 0 2px 0; justify-content: center; border-bottom: 2px solid #dcd7c9; border-radius: 0; }
+    .reveal .gantt .t { background: #1b5e3a; color: #fff; font-size: 22pt; font-weight: 900; justify-content: center; }
+    .reveal .gantt .t.g11 { background: #8a5a00; }
+    .reveal .gantt .work { background: #e8f2ec; }
+    .reveal .gantt .work.g11 { background: #fdf3e3; }
+    .reveal .gantt .eval { background: #d9a441; font-weight: 700; justify-content: center; text-align: center; }
+    .reveal .gantt .none { border: 1.5px dashed #b9b3a2; color: #6b756e; justify-content: center; }
+    .reveal .legend { font-size: 15pt; margin: 14px 0 0 0; color: #5f6b64; }
+    .reveal .legend i { color: #d9a441; margin-right: 6px; }
     .reveal .steps { display: flex; flex-direction: column; gap: 14px; }
     .reveal .steps .card { flex: 1; display: grid; grid-template-columns: 52px 1fr; align-items: center; padding: 12px 18px; }
     .reveal .steps .num { margin: 0; }
@@ -98,7 +109,24 @@
         <aside class="notes">【約 45 秒】課程分四個學期。高一上學 Python 基礎，高一下用 Python 處理資料、串接 AI，做出一個公開上線的網站。高二進入 AI 偵探社，上學期學 AI 模型，下學期學生成式 AI，並接上校內的語言模型。每個學期學生都會留下作品，但作品只能看出做了什麼，看不出每個主題學會了多少。上次委員提醒要做教學成效評估，就是要補上這一塊。</aside>
       </section>
 
-      <!-- 3 評估規畫（約 60 秒） -->
+      <!-- 3 每學期要做的事（約 25 秒） -->
+      <section id="schedule">
+        <p class="kicker">課程與評估時程</p>
+        <h2>每學期要做的事</h2>
+        <div class="content">
+          <div class="gantt">
+            <div class="h"></div><div class="h">期初</div><div class="h">學期中</div><div class="h">期末</div>
+            <div class="t">高一上</div><div class="none">未施測</div><div class="work">Python 基礎、每週線上解題</div><div class="eval">問卷調查</div>
+            <div class="t">高一下</div><div class="eval">認知評量</div><div class="work">網站每週加一頁、Vibe Coding</div><div class="eval">認知評量＋期末專題</div>
+            <div class="t g11">高二上</div><div class="eval">認知評量</div><div class="work g11">AI偵探社I：八個任務、硬體實作週</div><div class="eval">認知評量＋期末專題</div>
+            <div class="t g11">高二下</div><div class="eval">認知評量</div><div class="work g11">AI偵探社II：十一個任務、硬體實作週</div><div class="eval">認知評量＋期末專題</div>
+          </div>
+          <p class="legend"><i class="fa-solid fa-square"></i>評估學習成效的時間點</p>
+        </div>
+        <aside class="notes">【約 25 秒】這張表是每學期要做的事。中間是上課的內容，黃色的是評估的時間點。從高一下開始，每學期都是同樣的節奏：期初先評量，中間上課、做作品，期末再評量一次，並完成期末專題。</aside>
+      </section>
+
+      <!-- 4 評估規畫（約 50 秒） -->
       <section id="evaluation">
         <p class="kicker">回應委員建議｜教學成效評估</p>
         <h2>從下學期開始，每學期期初、期末各評一次</h2>
@@ -129,10 +157,10 @@
             </div>
           </div>
         </div>
-        <aside class="notes">【約 60 秒】評估分三段進行。高一上的課已經接近尾聲，來不及做期初評量，所以這學期先在期末做一次問卷調查，了解學生的學習情形和對課程的回饋。從高一下開始，每學期的期初和期末各做一次認知評量，針對該學期的學習主題，比較學生前後的了解程度。明年的高二也用同樣的做法，上、下學期都有期初和期末評量。</aside>
+        <aside class="notes">【約 50 秒】評估分三段進行。高一上的課已經接近尾聲，來不及做期初評量，所以這學期先在期末做一次問卷調查，了解學生的學習情形和對課程的回饋。從高一下開始，每學期的期初和期末各做一次認知評量，針對該學期的學習主題，比較學生前後的了解程度。明年的高二也用同樣的做法，上、下學期都有期初和期末評量。</aside>
       </section>
 
-      <!-- 4 認知評量怎麼做（約 60 秒） -->
+      <!-- 5 認知評量怎麼做（約 50 秒） -->
       <section id="method">
         <p class="kicker">回應委員建議｜教學成效評估</p>
         <h2>認知評量：同一份題目，期初、期末各問一次</h2>
@@ -164,7 +192,7 @@
             </div>
           </div>
         </div>
-        <aside class="notes">【約 60 秒】做法很簡單。把該學期的學習主題列出來，每個主題問一題：你對它了解多少？從沒聽過到能教別人，分成五級。期初問一次，記下學生的起點；期末用同一份題目再問一次，逐一主題比較前後差距。這樣不只知道學生整體有沒有進步，也看得出哪個主題進步最少，下一次上課就優先調整那個主題。以上是我的報告，謝謝各位委員。</aside>
+        <aside class="notes">【約 50 秒】做法很簡單。把該學期的學習主題列出來，每個主題問一題：你對它了解多少？從沒聽過到能教別人，分成五級。期初問一次，記下學生的起點；期末用同一份題目再問一次，逐一主題比較前後差距。這樣不只知道學生整體有沒有進步，也看得出哪個主題進步最少，下一次上課就優先調整那個主題。以上是我的報告，謝謝各位委員。</aside>
       </section>
 
     </div>
