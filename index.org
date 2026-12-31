@@ -87,7 +87,12 @@
 - [[https://letranger.github.io/PythonCourse/PythonBasic.html][Python基本教材]]｜[[https://letranger.github.io/PythonCourse/PythonAdvanced.html][Python進階教材]]
 - 資料分析：[[https://letranger.github.io/PythonCourse/Numpy.html][Numpy]]｜[[https://letranger.github.io/PythonCourse/Matplotlib.html][Matplotlib]]｜[[https://letranger.github.io/PythonCourse/Pandas.html][Pandas]]
 - 應用：[[https://letranger.github.io/PythonCourse/Crawler.html][Crawler: 網路資料解析與爬蟲]]｜[[https://letranger.github.io/PythonCourse/gui.html][GUI:Python的人機界面]]
-- Vibe Coding：[[https://letranger.github.io/PythonCourse/Week1.html][第 1 週：從踩坑到軟體開發]]｜[[https://letranger.github.io/PythonCourse/Week2.html][第 2 週：照規格開工，跑完第一輪]]｜[[https://letranger.github.io/PythonCourse/Week3.html][第 3 週：用 Codex 開發、除錯、加任務]]｜[[https://letranger.github.io/PythonCourse/Week1-2合併.html][兩節課壓縮版]]
+- Vibe Coding：
+  - [[https://letranger.github.io/PythonCourse/StreamlitProject.html][第 0 週：Streamlit 專題入門]]
+  - [[https://letranger.github.io/PythonCourse/VibeCoding-1.html][第 1 週：從踩坑到軟體開發]]
+  - [[https://letranger.github.io/PythonCourse/VibeCoding-2.html][第 2 週：照規格開工，跑完第一輪]]
+  - [[https://letranger.github.io/PythonCourse/VibeCoding-3.html][第 3 週：用 Codex 開發、除錯、加任務]]
+  - [[https://letranger.github.io/PythonCourse/Week1-2合併.html][兩節課壓縮版]]
 
 ** C++
 - [[https://letranger.github.io/CPP/BasicC++.html][C++ for TNFSH]]｜[[https://letranger.github.io/CPP/AdvanceC++.html][Advanced C++ Programming]]
@@ -96,7 +101,7 @@
 - [[https://letranger.github.io/Emacs/EmacsNotes.html][Emacs]]｜[[https://letranger.github.io/Emacs/EmacsOrgMode.html][Emacs Org]]
 
 ** 各學年度課程計畫 Course Plans
-- 115 學年度：[[https://letranger.github.io/PythonCourse/G10-Python/][高一多元選修：Python（Python入門、Python for AI）]]｜[[https://letranger.github.io/AI/G11-AI/][高二多元選修：AI偵探社 I、II]]｜[[https://letranger.github.io/course-plans/115/][課程簡介投影片]]
+- 115 學年度：[[https://letranger.github.io/PythonCourse/G10-Python/][高一多元選修：Python（Python入門、Python for AI）]]｜[[https://letranger.github.io/AI/G11-AI/][高二多元選修：AI偵探社 I、II]]｜[[https://letranger.github.io/course-plans/115/][課程簡介投影片]]｜[[https://letranger.github.io/course-plans/115/v2.html][課程簡介投影片（第 2 版）]]
 - 114 學年度：[[https://letranger.github.io/PythonCourse/114/Python入門.html][Python 入門]]｜[[https://letranger.github.io/AI/114/AI抽靈籤-學測卜聖卦.html][AI抽靈籤 學測卜聖卦]]
 - 113 學年度：[[https://letranger.github.io/AI/113/當AI遇上股票.html][當AI遇上股票]]
 
@@ -115,7 +120,7 @@
 - [[file:publications.org][完整教材與著作列表]]
 ** 研習與演講 Workshops & Talks
 - [[https://letranger.github.io/working/][研習、工作坊紀錄]]
-- YouTube 教學影片：[[https://www.youtube.com/@xletranger][Letranger Yen]]｜[[https://www.youtube.com/channel/UCuhT9jaUXr9ZwthtP8MA2iw][顏永進]]
+- [[https://www.youtube.com/@xletranger][YouTube 教學影片]]
 
 * 研究與學生指導 Research & Mentoring
 - 2026 國際科展 三等獎
